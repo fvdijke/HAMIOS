@@ -1,22 +1,57 @@
 <p align="center">
-<img width="692" height="707" alt="2026-06-15 13_51_00-HAMIOS" src="https://github.com/user-attachments/assets/66626bc2-40f5-41aa-a80e-9c3fbd28e76f" />
-
+  <img src="HAMIOS_LOGO.png" alt="HAMIOS Logo" width="200"/>
 </p>
 
-# HF Propagation & Atmosphere Monitor
+# HAMIOS 6
 
-**Real-time HF propagation and DX monitor for amateur radio operators — Windows 10/11**
+**Real-time HF propagation and DX monitor for radio amateurs — Windows, macOS, Linux and Raspberry Pi**
 
-> v5.9.1 · November 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
+> v6.1.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)](https://github.com/fvdijke/HAMIOS/releases/latest)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Raspberry%20Pi-blue)](https://github.com/fvdijke/HAMIOS/releases/latest)
+[![Python](https://img.shields.io/badge/python-3.14-blue)](https://www.python.org)
 [![Language](https://img.shields.io/badge/language-EN%20%7C%20NL-green)](https://github.com/fvdijke/HAMIOS)
 
+<p align="center"><img src="https://hamios.space/images/v6beta/hamios6-propagation.webp" alt="HAMIOS 6 — propagation map and path forecast" width="900"/></p>
+
+HAMIOS 6 is the current HAMIOS. Propagation, DX spots, satellites, lightning and your radio come together on a full-screen world map with glass panels on top — six views, one click apart:
+
+| View | What you get |
+|---|---|
+| 🗺 **Map** | Briefing with verdict and recommendations (click to tune), propagation map per band from your QTH, grey line, DX spots, WSPR, My signal, Watchlist and the path forecast |
+| 📶 **Bands** | 24-hour band radar in your local time, band activity, openings today, spots per continent |
+| 📟 **Console** | Your radio via CAT (VFO, S-meter, PWR/SWR/ALC), workable stations ranked by chance, beam view and rotator |
+| 🛰 **Sats** | Passes with naked-eye visibility, smooth satellites with footprints and orbits, Doppler tuning, rocket launches |
+| 📻 **Listen** | EiBi broadcast schedules, numbers stations and digital-mode frequencies, one click to tune |
+| ☀ **Space** | Solar data, storm forecast, ionosondes, sunspots, live NASA SDO images and flare chances |
+
+English and Dutch. Source code: **[fvdijke/HAMIOS6](https://github.com/fvdijke/HAMIOS6)**.
+
+## 🚀 Download HAMIOS 6
+
+All files are on the **[latest release](https://github.com/fvdijke/HAMIOS/releases/latest)** — one file, no installer.
+
+| Platform | File |
+|---|---|
+| Windows 10/11 (64-bit) | `HAMIOS6.exe` |
+| macOS Apple Silicon (M1 and later) | `HAMIOS6-macOS-arm64.dmg` |
+| macOS Intel | `HAMIOS6-macOS-intel.dmg` |
+| Linux x86_64 | `HAMIOS6-linux-x86_64.AppImage` |
+| Raspberry Pi 4/5, Linux arm64 | `HAMIOS6-linux-arm64.AppImage` (Raspberry Pi OS 13 or Ubuntu 24.04+) |
+
+- **Windows:** put `HAMIOS6.exe` in an empty folder of its own and run it. SmartScreen may warn because the EXE is not signed: *More info → Run anyway*.
+- **macOS:** open the DMG and drag HAMIOS 6 to Applications. The app is not signed by Apple: the first time, open *System Settings → Privacy & Security* and click *Open Anyway*.
+- **Linux / Raspberry Pi:** `chmod +x HAMIOS6-linux-*.AppImage` and start it.
+
+HAMIOS 6 has its own folder and settings. On the first start it can copy your HAMIOS 5 settings; HAMIOS 5 itself is never changed, so both can be installed side by side.
+
 ---
-  <img width="3155" height="1683" alt="2026-06-15 13_51_27-HF Propagation   Atmosphere Monitor" src="https://github.com/user-attachments/assets/04fc0a87-3e2d-4600-bc87-eadce8139d6c" />
+
+# HAMIOS 5.9.1 — previous version (Windows)
+
+HAMIOS 5 keeps the classic panel interface. It is no longer developed, but stays available: **[HAMIOS5.exe (v5.9.1)](https://github.com/fvdijke/HAMIOS/releases/tag/v5.9.1)**. The source code of HAMIOS 5 is in this repository; the documentation below is about HAMIOS 5.
 
 ## Overview
 
@@ -77,7 +112,7 @@ Toggleable via the **🗺 Overlays** button in the header:
 
 ### Ready-to-use EXE (Windows, no Python needed)
 
-1. Download **[HAMIOS5.exe](https://github.com/fvdijke/HAMIOS/releases/latest)** from the latest release
+1. Download **[HAMIOS5.exe](https://github.com/fvdijke/HAMIOS/releases/tag/v5.9.1)** from the v5.9.1 release
 2. Place in an empty folder
 3. Run — the world map is **automatically downloaded** on first start (~1–4 MB)
 

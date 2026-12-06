@@ -2,19 +2,56 @@
   <img src="HAMIOS_LOGO.png" alt="HAMIOS Logo" width="200"/>
 </p>
 
-# HF Voortplanting & Atmosfeer Monitor
+# HAMIOS 6
 
-**Real-time HF-voortplanting en DX-monitor voor radioamateurs — Windows 10/11**
+**Real-time HF-voortplanting en DX-monitor voor radioamateurs — Windows, macOS, Linux en Raspberry Pi**
 
-> v5.9.1 · November 2026 · Frank van Dijke · *Ontwikkeld met Claude AI (Anthropic)*
+> v6.1.0 · december 2026 · Frank van Dijke · *Ontwikkeld met Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)](https://github.com/fvdijke/HAMIOS/releases/latest)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Raspberry%20Pi-blue)](https://github.com/fvdijke/HAMIOS/releases/latest)
+[![Python](https://img.shields.io/badge/python-3.14-blue)](https://www.python.org)
 [![Language](https://img.shields.io/badge/language-EN%20%7C%20NL-green)](https://github.com/fvdijke/HAMIOS)
 
+<p align="center"><img src="https://hamios.space/images/v6beta/hamios6-propagation.webp" alt="HAMIOS 6 — propagatiekaart en padvoorspelling" width="900"/></p>
+
+HAMIOS 6 is de actuele HAMIOS. Propagatie, DX-spots, satellieten, bliksem en je radio komen samen op een wereldkaart die het hele venster vult, met glazen panelen erboven — zes schermen, één klik van elkaar:
+
+| Scherm | Wat je krijgt |
+|---|---|
+| 🗺 **Kaart** | Briefing met oordeel en aanbevelingen (klik = afstemmen), propagatiekaart per band vanaf je QTH, grijze lijn, DX-spots, WSPR, Mijn signaal, Watchlist en de padvoorspelling |
+| 📶 **Banden** | 24-uurs bandradar in je eigen tijd, bandactiviteit, openingen vandaag, spots per continent |
+| 📟 **Console** | Je radio via CAT (VFO, S-meter, PWR/SWR/ALC), werkbare stations op kans gesorteerd, beam-weergave en rotor |
+| 🛰 **Sats** | Passages met zichtbaarheid met het blote oog, vloeiend bewegende satellieten met footprints en banen, Doppler, raketlanceringen |
+| 📻 **Luisteren** | EiBi-omroepschema's, nummerstations en digitale-modefrequenties, één klik om af te stemmen |
+| ☀ **Ruimte** | Zonnedata, stormverwachting, ionosondes, zonnevlekken, live NASA SDO-beelden en kans op flares |
+
+Engels en Nederlands. Broncode: **[fvdijke/HAMIOS6](https://github.com/fvdijke/HAMIOS6)**.
+
+## 🚀 HAMIOS 6 downloaden
+
+Alle bestanden staan bij de **[nieuwste release](https://github.com/fvdijke/HAMIOS/releases/latest)** — één bestand, geen installatie.
+
+| Platform | Bestand |
+|---|---|
+| Windows 10/11 (64-bit) | `HAMIOS6.exe` |
+| macOS Apple Silicon (M1 en nieuwer) | `HAMIOS6-macOS-arm64.dmg` |
+| macOS Intel | `HAMIOS6-macOS-intel.dmg` |
+| Linux x86_64 | `HAMIOS6-linux-x86_64.AppImage` |
+| Raspberry Pi 4/5, Linux arm64 | `HAMIOS6-linux-arm64.AppImage` (Raspberry Pi OS 13 of Ubuntu 24.04+) |
+
+- **Windows:** zet `HAMIOS6.exe` in een eigen, lege map en start hem. SmartScreen kan waarschuwen omdat de EXE niet ondertekend is: *Meer info → Toch uitvoeren*.
+- **macOS:** open de DMG en sleep HAMIOS 6 naar Apps. De app is niet door Apple ondertekend: open de eerste keer *Systeeminstellingen → Privacy en beveiliging* en klik op *Toch openen*.
+- **Linux / Raspberry Pi:** `chmod +x HAMIOS6-linux-*.AppImage` en start hem.
+
+HAMIOS 6 heeft een eigen map en eigen instellingen. Bij de eerste start kan hij je HAMIOS 5-instellingen overnemen; HAMIOS 5 zelf wordt nooit gewijzigd, dus beide kunnen naast elkaar geïnstalleerd blijven.
+
 ---
+
+# HAMIOS 5.9.1 — vorige versie (Windows)
+
+HAMIOS 5 houdt de klassieke panelen-interface. Hij wordt niet verder ontwikkeld, maar blijft beschikbaar: **[HAMIOS5.exe (v5.9.1)](https://github.com/fvdijke/HAMIOS/releases/tag/v5.9.1)**. De broncode van HAMIOS 5 staat in deze repository; de documentatie hieronder gaat over HAMIOS 5.
 
 ## Overzicht
 
@@ -75,7 +112,7 @@ Aan/uit via de **🗺 Overlays**-knop in de header:
 
 ### Kant-en-klaar EXE (Windows, geen Python nodig)
 
-1. Download **[HAMIOS5.exe](https://github.com/fvdijke/HAMIOS/releases/latest)** van de nieuwste release
+1. Download **[HAMIOS5.exe](https://github.com/fvdijke/HAMIOS/releases/tag/v5.9.1)** van de v5.9.1-release
 2. Plaats in een lege map
 3. Voer uit — de wereldkaart wordt **automatisch gedownload** bij eerste start (~1–4 MB)
 
