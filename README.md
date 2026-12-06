@@ -6,7 +6,7 @@
 
 **Real-time HF propagation and DX monitor for radio amateurs — Windows, macOS, Linux and Raspberry Pi**
 
-> v6.1.1 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
+> v6.2.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
@@ -20,10 +20,10 @@ HAMIOS 6 is the current HAMIOS. Propagation, DX spots, satellites, lightning and
 
 | View | What you get |
 |---|---|
-| 🗺 **Map** | Briefing with verdict and recommendations (click to tune), propagation map per band from your QTH, grey line, DX spots, WSPR, My signal, Watchlist and the path forecast |
+| 🗺 **Map** | Briefing with verdict and recommendations (click to tune), propagation map per band from your QTH, grey line, DX spots, WSPR, My signal, Watchlist, the path forecast, live meteor scatter and NASA fireballs |
 | 📶 **Bands** | 24-hour band radar in your local time, band activity, openings today, spots per continent |
 | 🛰 **Sats** | Passes with naked-eye visibility, smooth satellites with footprints and orbits, Doppler tuning, rocket launches |
-| ☀ **Space** | Solar data, storm forecast, ionosondes, sunspots, live NASA SDO images and flare chances |
+| ☀ **Space** | Solar data, storm forecast, ionosondes, sunspots, live NASA SDO images, flare chances and meteor scatter (active shower, MS index, live MSK144) |
 | 📟 **Console** | Your radio via CAT (VFO, S-meter, PWR/SWR/ALC), workable stations ranked by chance, beam view and rotator |
 | 📻 **Listen** | EiBi broadcast schedules, numbers stations and digital-mode frequencies, one click to tune |
 
