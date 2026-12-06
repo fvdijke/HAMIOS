@@ -6,7 +6,7 @@
 
 **Real-time HF-voortplanting en DX-monitor voor radioamateurs — Windows, macOS, Linux en Raspberry Pi**
 
-> v6.1.0 · december 2026 · Frank van Dijke · *Ontwikkeld met Claude AI (Anthropic)*
+> v6.1.1 · december 2026 · Frank van Dijke · *Ontwikkeld met Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
@@ -22,10 +22,10 @@ HAMIOS 6 is de actuele HAMIOS. Propagatie, DX-spots, satellieten, bliksem en je 
 |---|---|
 | 🗺 **Kaart** | Briefing met oordeel en aanbevelingen (klik = afstemmen), propagatiekaart per band vanaf je QTH, grijze lijn, DX-spots, WSPR, Mijn signaal, Watchlist en de padvoorspelling |
 | 📶 **Banden** | 24-uurs bandradar in je eigen tijd, bandactiviteit, openingen vandaag, spots per continent |
-| 📟 **Console** | Je radio via CAT (VFO, S-meter, PWR/SWR/ALC), werkbare stations op kans gesorteerd, beam-weergave en rotor |
 | 🛰 **Sats** | Passages met zichtbaarheid met het blote oog, vloeiend bewegende satellieten met footprints en banen, Doppler, raketlanceringen |
-| 📻 **Luisteren** | EiBi-omroepschema's, nummerstations en digitale-modefrequenties, één klik om af te stemmen |
 | ☀ **Ruimte** | Zonnedata, stormverwachting, ionosondes, zonnevlekken, live NASA SDO-beelden en kans op flares |
+| 📟 **Console** | Je radio via CAT (VFO, S-meter, PWR/SWR/ALC), werkbare stations op kans gesorteerd, beam-weergave en rotor |
+| 📻 **Luisteren** | EiBi-omroepschema's, nummerstations en digitale-modefrequenties, één klik om af te stemmen |
 
 Engels en Nederlands. Broncode: **[fvdijke/HAMIOS6](https://github.com/fvdijke/HAMIOS6)**.
 
