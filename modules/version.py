@@ -13,8 +13,9 @@ met VERSION. Is die nieuwer, dan toont de splash UPDATE BESCHIKBAAR.
     HAMIOS_UPDATE_URL   = andere URL of een lokaal bestandspad
     HAMIOS_UPDATE_CHECK = 0  -> nooit online controleren
 
-Bij een release: VERSION hier ophogen, version.json in de repo-root gelijk
-zetten (tests/test_version.py bewaakt dat), bouwen, pushen.
+Bij een release: VERSION hier ophogen, bouwen, pushen. version.json in de
+repo-root is de nieuwste gepubliceerde HAMIOS (inmiddels HAMIOS 6) en is nooit
+ouder dan VERSION (tests/test_version.py bewaakt dat).
 """
 
 from __future__ import annotations

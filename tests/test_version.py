@@ -16,9 +16,13 @@ _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 class VersionTests(unittest.TestCase):
 
-    def test_version_json_matches_code(self):
+    def test_version_json_not_older_than_code(self):
+        # version.json is de nieuwste gepubliceerde HAMIOS (inmiddels HAMIOS 6),
+        # dus gelijk aan of nieuwer dan deze code, nooit ouder
         with open(os.path.join(_ROOT, "version.json"), encoding="utf-8") as f:
-            self.assertEqual(json.load(f)["version"], v.VERSION)
+            published = json.load(f)["version"]
+        self.assertTrue(v.is_valid_version(published))
+        self.assertGreaterEqual(v.compare_versions(published, v.VERSION), 0)
 
     def test_compare_versions(self):
         self.assertEqual(v.compare_versions("5.8.3", "5.8.3"), 0)

@@ -1,5 +1,5 @@
 {
-  "_info": "Published HAMIOS version. HAMIOS fetches this file from GitHub (main) at start-up and shows UPDATE AVAILABLE on the splash screen when this version is newer than its own (modules/version.py). Bump both together, build, push.",
+  "_info": "Latest published HAMIOS version. HAMIOS 5 fetches this file from GitHub (main) at start-up and shows UPDATE AVAILABLE on the splash screen when this version is newer than its own (modules/version.py); the link opens the latest release (now HAMIOS 6). HAMIOS 6 checks hamios.space/hamios6/version.json instead.",
   "app": "hamios",
-  "version": "5.9.1"
+  "version": "6.3.0"
 }
