@@ -6,7 +6,7 @@
 
 **Real-time HF propagation and DX monitor for radio amateurs — Windows, macOS, Linux and Raspberry Pi**
 
-> v6.7.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
+> v6.7.1 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
