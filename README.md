@@ -6,7 +6,7 @@
 
 **Real-time HF propagation and DX monitor for radio amateurs — Windows, macOS, Linux and Raspberry Pi**
 
-> v6.7.1 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
+> v6.8.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
@@ -29,8 +29,8 @@ HAMIOS 6 is the current HAMIOS. Propagation, DX spots, satellites, lightning and
 
 Two extra windows, both **beta** and receive only (HAMIOS never transmits):
 
-- **Decoder** — FT8, FT4, WSPR, JT65, JT9 and JS8Call, plus SSTV and WEFAX pictures, from your radio's audio or the SDR; every station on its own map and on the main map.
-- **SDR** — your own receiver without other programs: SDRplay RSP, HackRF One and RTL-SDR (libraries from your own installations), waterfall and spectrum, all common modes, WFM stereo with RDS.
+- **Decoder** — FT8, FT4, WSPR, JT65, JT9 and JS8Call, plus SSTV and WEFAX pictures (with a live status card), from your radio's audio or the SDR; every station on its own map and on the main map. Over CAT the waterfall shows your radio's filter: width, IF shift, notch and contour.
+- **SDR** — your own receiver without other programs: SDRplay RSP, HackRF One and RTL-SDR (libraries from your own installations), waterfall and spectrum, all common modes, WFM stereo with RDS, and a second sound output for a virtual audio cable to WSJT-X or fldigi.
 
 English, Dutch, German and French. Source code: **[fvdijke/HAMIOS6](https://github.com/fvdijke/HAMIOS6)**.
 
