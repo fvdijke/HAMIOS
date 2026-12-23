@@ -6,7 +6,7 @@
 
 **Real-time HF propagation and DX monitor for radio amateurs — Windows, macOS, Linux and Raspberry Pi**
 
-> v6.9.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
+> v6.10.0 · December 2026 · Frank van Dijke · *Developed with Claude AI (Anthropic)*
 
 [![Website](https://img.shields.io/badge/website-hamios.space-orange)](https://hamios.space)
 [![Release](https://img.shields.io/github/v/release/fvdijke/HAMIOS?label=latest)](https://github.com/fvdijke/HAMIOS/releases/latest)
@@ -22,14 +22,14 @@ HAMIOS 6 is the current HAMIOS. Propagation, DX spots, satellites, lightning and
 |---|---|
 | 🗺 **Map** | Briefing with verdict and recommendations (click to tune), propagation map per band from your QTH, grey line, DX spots, WSPR, My signal, Watchlist, the path forecast, live meteor scatter and NASA fireballs |
 | 📶 **Bands** | 24-hour band radar in your local time, band activity, openings today, spots per continent |
-| 🛰 **Sats** | Passes with naked-eye visibility, smooth satellites with footprints and orbits, Doppler tuning, rocket launches |
+| 🛰 **Sats** | Passes with naked-eye visibility, smooth satellites with footprints and orbits, Doppler tuning, rocket launches, SSTV from space (when the ISS sends pictures, with passes and alerts) |
 | ☀ **Space** | Solar data, storm forecast, ionosondes, sunspots, live NASA SDO images, flare chances and meteor scatter (active shower, MS index, live MSK144) |
 | 📟 **Console** | Your radio via CAT — Hamlib for 300+ radios (VFO, mode buttons, S-meter, PWR/SWR/ALC, Radio info with everything the radio reports), workable stations ranked by chance, beam view and rotator |
-| 📻 **Listen** | EiBi broadcast schedules, numbers stations, digital-mode and picture-mode frequencies and your own list; one click to tune, through CAT or the SDR (switch per frequency); filter by target or language, antenna port kept per frequency |
+| 📻 **Listen** | EiBi broadcast schedules, numbers stations, digital-mode and picture-mode frequencies and your own list; one click to tune, through your radio or the SDR (TRX \| SDR switch per frequency); filter by target or language, antenna port kept per frequency |
 
 Two extra windows, both **beta** and receive only (HAMIOS never transmits):
 
-- **Decoder** — FT8, FT4, WSPR, JT65, JT9 and JS8Call, plus SSTV and WEFAX pictures (with a live status card), from your radio's audio or the SDR; every station on its own map and on the main map. Over CAT the waterfall shows your radio's filter: width, IF shift, notch and contour.
+- **Decoder** — FT8, FT4, WSPR, JT65, JT9 and JS8Call, plus SSTV and WEFAX pictures (with a live status card; Start also decodes a picture you tuned in to halfway), from your radio's audio or the SDR; every station on its own map and on the main map. Over CAT the waterfall shows your radio's filter: width, IF shift, notch and contour.
 - **SDR** — your own receiver without other programs: SDRplay RSP, HackRF One and RTL-SDR (libraries from your own installations), waterfall and spectrum, all common modes, WFM stereo with RDS, your own frequency list (edit, sort, flags in the waterfall), and a second sound output for a virtual audio cable to WSJT-X or fldigi.
 
 English, Dutch, German and French. Source code: **[fvdijke/HAMIOS6](https://github.com/fvdijke/HAMIOS6)**.
